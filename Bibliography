@@ -1,0 +1,47 @@
+@article{loonam2021,
+  author  = {Loonam, Kenneth E. and Ausband, David E. and Lukacs, Paul M. and Mitchell, Michael S. and Robinson, Hugh S.},
+  title   = {Estimating Abundance of an Unmarked, Low-Density Species using Cameras},
+  journal = {The Journal of Wildlife Management},
+  year    = {2021},
+  volume  = {85},
+  number  = {1},
+  pages   = {87--96},
+  doi     = {10.1002/jwmg.21950}
+}
+
+@article{beausoleil2016,
+  author  = {Beausoleil, Richard A. and Clark, Joseph D. and Maletzke, Benjamin T.},
+  title   = {A long-term evaluation of biopsy darts and {DNA} to estimate cougar density: An agency-citizen science collaboration},
+  journal = {Wildlife Society Bulletin},
+  year    = {2016},
+  volume  = {40},
+  number  = {3},
+  pages   = {583--592},
+  doi     = {10.1002/wsb.675}
+}
+
+@misc{mtfwp_lion,
+  author = {{Montana Fish, Wildlife \& Parks}},
+  title  = {Mountain Lion},
+  url    = {https://fwp.mt.gov/conservation/wildlife-management/mountain-lion},
+  note   = {Accessed December 18, 2026}
+}
+
+@misc{mtfwp_elk,
+  author       = {{Montana Fish, Wildlife \& Parks}},
+  title        = {Hunt by Species: Elk},
+  year         = {2026},
+  url          = {https://fwp.mt.gov/hunt/regulations/elk},
+  urldate      = {2026-12-18}
+}
+
+@misc{mtfwp_quotastatus,
+  author       = {{Montana Fish, Wildlife \& Parks}},
+  title        = {Mountain Lion Harvest Quota Status},
+  year         = {2026},
+  howpublished = {Online database},
+  url          = {https://myfwp.mt.gov/fwpPub/speciesHuntingGuide?wmrSpeciesCd=ML},
+  urldate      = {2026-12-18}
+}
+
+
